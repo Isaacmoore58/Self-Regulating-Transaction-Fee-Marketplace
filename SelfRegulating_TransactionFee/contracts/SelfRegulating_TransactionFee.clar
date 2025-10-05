@@ -144,7 +144,6 @@
     true
   )
 )
-
 (define-private (update-user-stats (user principal) (fee uint) (priority uint))
   (begin
     (let
