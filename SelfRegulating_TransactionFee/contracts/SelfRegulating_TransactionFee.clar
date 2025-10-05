@@ -54,7 +54,6 @@
   uint
   uint
 )
-
 ;; Initialize priority multipliers
 (map-set priority-multipliers priority-low u80)    ;; 0.8x
 (map-set priority-multipliers priority-medium u100) ;; 1x
