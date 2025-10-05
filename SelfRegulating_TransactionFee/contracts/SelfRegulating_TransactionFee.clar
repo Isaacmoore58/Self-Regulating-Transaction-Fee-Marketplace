@@ -217,7 +217,6 @@
 )
 
 ;; Public functions
-
 (define-public (submit-transaction (priority uint))
   (let
     (
