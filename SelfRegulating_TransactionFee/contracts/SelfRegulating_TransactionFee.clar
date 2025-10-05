@@ -254,7 +254,6 @@
     })
   )
 )
-
 (define-public (manual-advance-epoch)
   (let
     (
