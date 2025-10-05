@@ -118,7 +118,6 @@
 )
 
 ;; Private functions
-
 (define-private (update-epoch-stats (tx-count-delta uint) (fee uint) (priority uint))
   (begin
     (let
