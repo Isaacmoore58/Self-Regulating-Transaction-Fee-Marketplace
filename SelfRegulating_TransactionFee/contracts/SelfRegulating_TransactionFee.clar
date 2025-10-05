@@ -167,7 +167,6 @@
     true
   )
 )
-
 (define-private (adjust-multiplier (demand-score uint))
   (let
     (
